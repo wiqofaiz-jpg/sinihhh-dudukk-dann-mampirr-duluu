@@ -1,1 +1,0 @@
-# sinihhh-dudukk-dann-mampirr-duluu
